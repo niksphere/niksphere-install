@@ -205,6 +205,15 @@
       "website": [
         {
           "name": "Niksphere Website",
+          "version": "v1.0.0-build.118-channel.insider",
+          "published_at": "2026-12-12T12:30:03Z",
+          "downloads": {},
+          "specs": {
+            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-website-v1.0.0-build.118-channel.insider/niksphere-website-v1.0.0-build.118-channel.insider-release-notes.json"
+          }
+        },
+        {
+          "name": "Niksphere Website",
           "version": "v1.0.0-build.117-channel.insider",
           "published_at": "2026-12-11T12:21:18Z",
           "downloads": {},
