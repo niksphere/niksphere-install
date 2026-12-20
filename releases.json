@@ -274,60 +274,6 @@
           "specs": {
             "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-website-v1.0.0-build.119-channel.insider/niksphere-website-v1.0.0-build.119-channel.insider-release-notes.json"
           }
-        },
-        {
-          "name": "Niksphere Website",
-          "version": "v1.0.0-build.118-channel.insider",
-          "published_at": "2026-12-12T12:30:03Z",
-          "downloads": {},
-          "specs": {
-            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-website-v1.0.0-build.118-channel.insider/niksphere-website-v1.0.0-build.118-channel.insider-release-notes.json"
-          }
-        },
-        {
-          "name": "Niksphere Website",
-          "version": "v1.0.0-build.117-channel.insider",
-          "published_at": "2026-12-11T12:21:18Z",
-          "downloads": {},
-          "specs": {
-            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-website-v1.0.0-build.117-channel.insider/niksphere-website-v1.0.0-build.117-channel.insider-release-notes.json"
-          }
-        },
-        {
-          "name": "Niksphere Website",
-          "version": "v1.0.0-build.116-channel.insider",
-          "published_at": "2026-12-10T11:36:15Z",
-          "downloads": {},
-          "specs": {
-            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-website-v1.0.0-build.116-channel.insider/niksphere-website-v1.0.0-build.116-channel.insider-release-notes.json"
-          }
-        },
-        {
-          "name": "Niksphere Website",
-          "version": "v1.0.0-build.115-channel.insider",
-          "published_at": "2026-12-09T07:59:59Z",
-          "downloads": {},
-          "specs": {
-            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-website-v1.0.0-build.115-channel.insider/niksphere-website-v1.0.0-build.115-channel.insider-release-notes.json"
-          }
-        },
-        {
-          "name": "Niksphere Website",
-          "version": "v1.0.0-build.114-channel.insider",
-          "published_at": "2026-12-08T08:38:39Z",
-          "downloads": {},
-          "specs": {
-            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-website-v1.0.0-build.114-channel.insider/niksphere-website-v1.0.0-build.114-channel.insider-release-notes.json"
-          }
-        },
-        {
-          "name": "Niksphere Website",
-          "version": "v1.0.0-build.113-channel.insider",
-          "published_at": "2026-12-07T04:41:40Z",
-          "downloads": {},
-          "specs": {
-            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-website-v1.0.0-build.113-channel.insider/niksphere-website-v1.0.0-build.113-channel.insider-release-notes.json"
-          }
         }
       ],
       "engine": [
