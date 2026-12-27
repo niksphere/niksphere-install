@@ -205,6 +205,15 @@
       "website": [
         {
           "name": "Niksphere Website",
+          "version": "v1.0.0-insider.134",
+          "published_at": "2026-12-27T16:53:02Z",
+          "downloads": {},
+          "specs": {
+            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-website-v1.0.0-insider.134/niksphere-website-v1.0.0-insider.134-release-notes.json"
+          }
+        },
+        {
+          "name": "Niksphere Website",
           "version": "v1.0.0-build.133-channel.insider",
           "published_at": "2026-12-27T02:54:10Z",
           "downloads": {},
@@ -264,6 +273,38 @@
           "downloads": {},
           "specs": {
             "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-website-v1.0.0-build.127-channel.insider/niksphere-website-v1.0.0-build.127-channel.insider-release-notes.json"
+          }
+        }
+      ],
+      "ide-vscode": [
+        {
+          "name": "Niksphere VS Code Extension",
+          "version": "v1.0.0-insider.184",
+          "published_at": "2026-12-27T16:52:54Z",
+          "downloads": {
+            "vsix": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-ide-vscode-v1.0.0-insider.184/niksphere-ide-vscode-v1.0.0-insider.184.vsix",
+              "size": 178192
+            }
+          },
+          "specs": {
+            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-ide-vscode-v1.0.0-insider.184/niksphere-ide-vscode-v1.0.0-insider.184-release-notes.json",
+            "sbom": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-ide-vscode-v1.0.0-insider.184/niksphere-ide-vscode-v1.0.0-insider.184-sbom.cdx.json"
+          }
+        },
+        {
+          "name": "Niksphere VS Code Extension",
+          "version": "v1.0.0-build.143-channel.insider",
+          "published_at": "2026-11-17T05:14:58Z",
+          "downloads": {
+            "vsix": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-ide-vscode-v1.0.0-build.143-channel.insider/niksphere-ide-vscode-v1.0.0-build.143-channel.insider.vsix",
+              "size": 178336
+            }
+          },
+          "specs": {
+            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-ide-vscode-v1.0.0-build.143-channel.insider/niksphere-ide-vscode-v1.0.0-build.143-channel.insider-release-notes.json",
+            "sbom": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-ide-vscode-v1.0.0-build.143-channel.insider/niksphere-ide-vscode-v1.0.0-build.143-channel.insider-sbom.cdx.json"
           }
         }
       ],
@@ -329,23 +370,6 @@
           },
           "sdks": {
             "go": "niksphere-cloud-v1.0.0-build.139-channel.insider-sdk-go.zip"
-          }
-        }
-      ],
-      "ide-vscode": [
-        {
-          "name": "Niksphere VS Code Extension",
-          "version": "v1.0.0-build.143-channel.insider",
-          "published_at": "2026-11-17T05:14:58Z",
-          "downloads": {
-            "vsix": {
-              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-ide-vscode-v1.0.0-build.143-channel.insider/niksphere-ide-vscode-v1.0.0-build.143-channel.insider.vsix",
-              "size": 178336
-            }
-          },
-          "specs": {
-            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-ide-vscode-v1.0.0-build.143-channel.insider/niksphere-ide-vscode-v1.0.0-build.143-channel.insider-release-notes.json",
-            "sbom": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-ide-vscode-v1.0.0-build.143-channel.insider/niksphere-ide-vscode-v1.0.0-build.143-channel.insider-sbom.cdx.json"
           }
         }
       ],
