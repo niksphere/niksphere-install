@@ -79,6 +79,21 @@
           }
         }
       ],
+      "cloud": [
+        {
+          "name": "Niksphere Cloud",
+          "version": "v1.0.0",
+          "published_at": "2026-12-27T18:33:57Z",
+          "downloads": {},
+          "specs": {
+            "openapi": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cloud-v1.0.0/niksphere-cloud-v1.0.0-openapi.json",
+            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cloud-v1.0.0/niksphere-cloud-v1.0.0-release-notes.json"
+          },
+          "sdks": {
+            "go": "niksphere-cloud-v1.0.0-sdk-go.zip"
+          }
+        }
+      ],
       "cli": [
         {
           "name": "Niksphere CLI",
