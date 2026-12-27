@@ -308,6 +308,34 @@
           }
         }
       ],
+      "cloud": [
+        {
+          "name": "Niksphere Cloud",
+          "version": "v1.0.0-insider.180",
+          "published_at": "2026-12-27T17:02:52Z",
+          "downloads": {},
+          "specs": {
+            "openapi": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cloud-v1.0.0-insider.180/niksphere-cloud-v1.0.0-insider.180-openapi.json",
+            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cloud-v1.0.0-insider.180/niksphere-cloud-v1.0.0-insider.180-release-notes.json"
+          },
+          "sdks": {
+            "go": "niksphere-cloud-v1.0.0-insider.180-sdk-go.zip"
+          }
+        },
+        {
+          "name": "Niksphere Cloud",
+          "version": "v1.0.0-build.139-channel.insider",
+          "published_at": "2026-11-17T05:22:59Z",
+          "downloads": {},
+          "specs": {
+            "openapi": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cloud-v1.0.0-build.139-channel.insider/niksphere-cloud-v1.0.0-build.139-channel.insider-openapi.json",
+            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cloud-v1.0.0-build.139-channel.insider/niksphere-cloud-v1.0.0-build.139-channel.insider-release-notes.json"
+          },
+          "sdks": {
+            "go": "niksphere-cloud-v1.0.0-build.139-channel.insider-sdk-go.zip"
+          }
+        }
+      ],
       "cli": [
         {
           "name": "Niksphere CLI",
@@ -451,21 +479,6 @@
           },
           "sdks": {
             "go": "niksphere-engine-v1.1.0-build.162-channel.insider-sdk-go.zip"
-          }
-        }
-      ],
-      "cloud": [
-        {
-          "name": "Niksphere Cloud",
-          "version": "v1.0.0-build.139-channel.insider",
-          "published_at": "2026-11-17T05:22:59Z",
-          "downloads": {},
-          "specs": {
-            "openapi": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cloud-v1.0.0-build.139-channel.insider/niksphere-cloud-v1.0.0-build.139-channel.insider-openapi.json",
-            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cloud-v1.0.0-build.139-channel.insider/niksphere-cloud-v1.0.0-build.139-channel.insider-release-notes.json"
-          },
-          "sdks": {
-            "go": "niksphere-cloud-v1.0.0-build.139-channel.insider-sdk-go.zip"
           }
         }
       ]
