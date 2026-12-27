@@ -8,7 +8,11 @@ Write-Host "Uninstalling Niksphere..."
 # 1. Remove files
 $ProcessName = "nik"
 
-if (Test-Path $BaseDir) {
+# $BaseDir also holds data that does not belong to the installation, such as the Engine database and the CLI
+# state, so only the files placed by install.ps1 are removed.
+$InstalledPaths = @($InstallDir, (Join-Path $BaseDir "uninstall.ps1")) | Where-Object { Test-Path $_ }
+
+if ($InstalledPaths) {
     # Isolate the executable by renaming it to break automatic process restart loops (e.g., from VS Code)
     # This works better than renaming the directory, which can be locked by a file watcher.
     $ExePath = Join-Path $InstallDir "nik.exe"
@@ -17,8 +21,6 @@ if (Test-Path $BaseDir) {
             Rename-Item -Path $ExePath -NewName "nik.delete.exe" -ErrorAction SilentlyContinue
         } catch {}
     }
-    
-    $TargetDir = $BaseDir
 
     if (Get-Process -Name $ProcessName -ErrorAction SilentlyContinue) {
         Write-Host "Stopping running instances of $ProcessName..."
@@ -26,10 +28,16 @@ if (Test-Path $BaseDir) {
         Start-Sleep -Seconds 1
     }
 
-    Remove-Item -Path $TargetDir -Recurse -Force
-    Write-Host "Niksphere directory has been removed."
+    Remove-Item -Path $InstalledPaths -Recurse -Force
+    Write-Host "Niksphere CLI files have been removed."
+
+    if (Get-ChildItem -Path $BaseDir -Force) {
+        Write-Host "Other Niksphere data in $BaseDir has been kept."
+    } else {
+        Remove-Item -Path $BaseDir -Force
+    }
 } else {
-    Write-Host "Niksphere files ($BaseDir) were not found."
+    Write-Host "Niksphere CLI files were not found in $BaseDir."
 }
 
 # 2. Remove from PATH
