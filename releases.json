@@ -308,6 +308,104 @@
           }
         }
       ],
+      "engine": [
+        {
+          "name": "Niksphere Engine",
+          "version": "v1.1.0-insider.203",
+          "published_at": "2026-12-27T17:10:02Z",
+          "downloads": {
+            "linux-arm64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-insider.203/niksphere-engine-v1.1.0-insider.203-linux-arm64",
+              "size": 46661794
+            },
+            "linux-x64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-insider.203/niksphere-engine-v1.1.0-insider.203-linux-x64",
+              "size": 49881250
+            },
+            "mac-arm64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-insider.203/niksphere-engine-v1.1.0-insider.203-mac-arm64",
+              "size": 48009186
+            },
+            "mac-x64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-insider.203/niksphere-engine-v1.1.0-insider.203-mac-x64",
+              "size": 50938704
+            },
+            "win-arm64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-insider.203/niksphere-engine-v1.1.0-insider.203-win-arm64.exe",
+              "size": 46988800
+            },
+            "win-x64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-insider.203/niksphere-engine-v1.1.0-insider.203-win-x64.exe",
+              "size": 50843648
+            }
+          },
+          "specs": {
+            "openapi": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-insider.203/niksphere-engine-v1.1.0-insider.203-openapi.json",
+            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-insider.203/niksphere-engine-v1.1.0-insider.203-release-notes.json",
+            "usage": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-insider.203/niksphere-engine-v1.1.0-insider.203-usage.json",
+            "config": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-insider.203/niksphere-engine-v1.1.0-insider.203-config.json",
+            "sbom": {
+              "win-x64": "niksphere-engine-v1.1.0-insider.203-win-x64-sbom.cdx.json",
+              "win-arm64": "niksphere-engine-v1.1.0-insider.203-win-arm64-sbom.cdx.json",
+              "linux-x64": "niksphere-engine-v1.1.0-insider.203-linux-x64-sbom.cdx.json",
+              "linux-arm64": "niksphere-engine-v1.1.0-insider.203-linux-arm64-sbom.cdx.json",
+              "mac-x64": "niksphere-engine-v1.1.0-insider.203-mac-x64-sbom.cdx.json",
+              "mac-arm64": "niksphere-engine-v1.1.0-insider.203-mac-arm64-sbom.cdx.json"
+            }
+          },
+          "sdks": {
+            "go": "niksphere-engine-v1.1.0-insider.203-sdk-go.zip"
+          }
+        },
+        {
+          "name": "Niksphere Engine",
+          "version": "v1.1.0-build.162-channel.insider",
+          "published_at": "2026-11-17T05:26:05Z",
+          "downloads": {
+            "linux-arm64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-build.162-channel.insider/niksphere-engine-v1.1.0-build.162-channel.insider-linux-arm64",
+              "size": 46596258
+            },
+            "linux-x64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-build.162-channel.insider/niksphere-engine-v1.1.0-build.162-channel.insider-linux-x64",
+              "size": 49799330
+            },
+            "mac-arm64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-build.162-channel.insider/niksphere-engine-v1.1.0-build.162-channel.insider-mac-arm64",
+              "size": 47924546
+            },
+            "mac-x64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-build.162-channel.insider/niksphere-engine-v1.1.0-build.162-channel.insider-mac-x64",
+              "size": 50854752
+            },
+            "win-arm64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-build.162-channel.insider/niksphere-engine-v1.1.0-build.162-channel.insider-win-arm64.exe",
+              "size": 46912512
+            },
+            "win-x64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-build.162-channel.insider/niksphere-engine-v1.1.0-build.162-channel.insider-win-x64.exe",
+              "size": 50760192
+            }
+          },
+          "specs": {
+            "openapi": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-build.162-channel.insider/niksphere-engine-v1.1.0-build.162-channel.insider-openapi.json",
+            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-build.162-channel.insider/niksphere-engine-v1.1.0-build.162-channel.insider-release-notes.json",
+            "usage": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-build.162-channel.insider/niksphere-engine-v1.1.0-build.162-channel.insider-usage.json",
+            "config": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-build.162-channel.insider/niksphere-engine-v1.1.0-build.162-channel.insider-config.json",
+            "sbom": {
+              "win-x64": "niksphere-engine-v1.1.0-build.162-channel.insider-win-x64-sbom.cdx.json",
+              "win-arm64": "niksphere-engine-v1.1.0-build.162-channel.insider-win-arm64-sbom.cdx.json",
+              "linux-x64": "niksphere-engine-v1.1.0-build.162-channel.insider-linux-x64-sbom.cdx.json",
+              "linux-arm64": "niksphere-engine-v1.1.0-build.162-channel.insider-linux-arm64-sbom.cdx.json",
+              "mac-x64": "niksphere-engine-v1.1.0-build.162-channel.insider-mac-x64-sbom.cdx.json",
+              "mac-arm64": "niksphere-engine-v1.1.0-build.162-channel.insider-mac-arm64-sbom.cdx.json"
+            }
+          },
+          "sdks": {
+            "go": "niksphere-engine-v1.1.0-build.162-channel.insider-sdk-go.zip"
+          }
+        }
+      ],
       "cloud": [
         {
           "name": "Niksphere Cloud",
@@ -429,56 +527,6 @@
               "mac-x64": "niksphere-cli-v1.1.0-build.117-channel.insider-mac-x64-sbom.cdx.json",
               "mac-arm64": "niksphere-cli-v1.1.0-build.117-channel.insider-mac-arm64-sbom.cdx.json"
             }
-          }
-        }
-      ],
-      "engine": [
-        {
-          "name": "Niksphere Engine",
-          "version": "v1.1.0-build.162-channel.insider",
-          "published_at": "2026-11-17T05:26:05Z",
-          "downloads": {
-            "linux-arm64": {
-              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-build.162-channel.insider/niksphere-engine-v1.1.0-build.162-channel.insider-linux-arm64",
-              "size": 46596258
-            },
-            "linux-x64": {
-              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-build.162-channel.insider/niksphere-engine-v1.1.0-build.162-channel.insider-linux-x64",
-              "size": 49799330
-            },
-            "mac-arm64": {
-              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-build.162-channel.insider/niksphere-engine-v1.1.0-build.162-channel.insider-mac-arm64",
-              "size": 47924546
-            },
-            "mac-x64": {
-              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-build.162-channel.insider/niksphere-engine-v1.1.0-build.162-channel.insider-mac-x64",
-              "size": 50854752
-            },
-            "win-arm64": {
-              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-build.162-channel.insider/niksphere-engine-v1.1.0-build.162-channel.insider-win-arm64.exe",
-              "size": 46912512
-            },
-            "win-x64": {
-              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-build.162-channel.insider/niksphere-engine-v1.1.0-build.162-channel.insider-win-x64.exe",
-              "size": 50760192
-            }
-          },
-          "specs": {
-            "openapi": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-build.162-channel.insider/niksphere-engine-v1.1.0-build.162-channel.insider-openapi.json",
-            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-build.162-channel.insider/niksphere-engine-v1.1.0-build.162-channel.insider-release-notes.json",
-            "usage": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-build.162-channel.insider/niksphere-engine-v1.1.0-build.162-channel.insider-usage.json",
-            "config": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-engine-v1.1.0-build.162-channel.insider/niksphere-engine-v1.1.0-build.162-channel.insider-config.json",
-            "sbom": {
-              "win-x64": "niksphere-engine-v1.1.0-build.162-channel.insider-win-x64-sbom.cdx.json",
-              "win-arm64": "niksphere-engine-v1.1.0-build.162-channel.insider-win-arm64-sbom.cdx.json",
-              "linux-x64": "niksphere-engine-v1.1.0-build.162-channel.insider-linux-x64-sbom.cdx.json",
-              "linux-arm64": "niksphere-engine-v1.1.0-build.162-channel.insider-linux-arm64-sbom.cdx.json",
-              "mac-x64": "niksphere-engine-v1.1.0-build.162-channel.insider-mac-x64-sbom.cdx.json",
-              "mac-arm64": "niksphere-engine-v1.1.0-build.162-channel.insider-mac-arm64-sbom.cdx.json"
-            }
-          },
-          "sdks": {
-            "go": "niksphere-engine-v1.1.0-build.162-channel.insider-sdk-go.zip"
           }
         }
       ]
