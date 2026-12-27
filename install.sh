@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Downloads the Niksphere CLI and lets it install itself. Everything else is done by "nik self install".
+# Downloads the Niksphere CLI and lets it install itself. Everything else is done by "nsp self install".
 set -euo pipefail
 
 fail() { echo "Error: $1" >&2; exit 1; }
@@ -34,9 +34,9 @@ TMP_DIR="$(mktemp -d)"
 trap 'rm -rf "$TMP_DIR"' EXIT
 
 echo "Downloading $URL..."
-curl -fsSL "$URL" -o "$TMP_DIR/nik"
-if command -v sha256sum >/dev/null; then ACTUAL="$(sha256sum "$TMP_DIR/nik")"; else ACTUAL="$(shasum -a 256 "$TMP_DIR/nik")"; fi
+curl -fsSL "$URL" -o "$TMP_DIR/nsp"
+if command -v sha256sum >/dev/null; then ACTUAL="$(sha256sum "$TMP_DIR/nsp")"; else ACTUAL="$(shasum -a 256 "$TMP_DIR/nsp")"; fi
 [ "${ACTUAL%% *}" = "$SHA256" ] || fail "SHA-256 checksum mismatch for $URL."
 
-chmod +x "$TMP_DIR/nik"
-"$TMP_DIR/nik" self install
+chmod +x "$TMP_DIR/nsp"
+"$TMP_DIR/nsp" self install

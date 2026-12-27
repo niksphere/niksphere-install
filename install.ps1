@@ -4,7 +4,7 @@ param (
     [string]$Version = ""
 )
 
-# Downloads the Niksphere CLI and lets it install itself. Everything else is done by "nik self install".
+# Downloads the Niksphere CLI and lets it install itself. Everything else is done by "nsp self install".
 $ErrorActionPreference = "Stop"
 
 $Release = if ($Version) { $Version } else { $Channel }
@@ -22,7 +22,7 @@ $null, $Sha256, $Url = $Entry -split " "
 $TempDir = Join-Path ([System.IO.Path]::GetTempPath()) "niksphere-install-$([guid]::NewGuid())"
 New-Item -ItemType Directory -Path $TempDir | Out-Null
 try {
-    $Exe = Join-Path $TempDir "nik.exe"
+    $Exe = Join-Path $TempDir "nsp.exe"
     Write-Host "Downloading $Url..."
     Invoke-WebRequest -Uri $Url -OutFile $Exe -UseBasicParsing
     if ((Get-FileHash $Exe -Algorithm SHA256).Hash -ne $Sha256) { throw "SHA-256 checksum mismatch for $Url." }
