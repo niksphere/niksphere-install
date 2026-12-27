@@ -63,7 +63,7 @@ module.exports = async ({ github, context, core }, dryRunInput) => {
   const now = new Date();
   const SEVEN_DAYS_MS = 7 * 24 * 60 * 60 * 1000;
   const getInsiderTag = (version) =>
-    (version.metadata?.container?.tags || []).find((tag) => tag.endsWith('-channel.insider'));
+    (version.metadata?.container?.tags || []).find((tag) => /^v\d+\.\d+\.\d+-insider\.\d+$/.test(tag));
   const getVersionDate = (v) => new Date(v.created_at);
 
   for (const pkg of packages) {
