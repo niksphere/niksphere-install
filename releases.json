@@ -308,6 +308,102 @@
           }
         }
       ],
+      "cli": [
+        {
+          "name": "Niksphere CLI",
+          "version": "v1.1.0-insider.192",
+          "published_at": "2026-12-27T16:58:43Z",
+          "downloads": {
+            "linux-arm64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-insider.192/niksphere-cli-v1.1.0-insider.192-linux-arm64",
+              "size": 25362592,
+              "sha256": "0668484bfbca0205fc94984ccc872fd9e06a27e964f9b4e1045b9ec19307625a"
+            },
+            "linux-x64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-insider.192/niksphere-cli-v1.1.0-insider.192-linux-x64",
+              "size": 27291911,
+              "sha256": "fbb96ee75e42bfb39374f3d2c7bb536650703a32276b8ff3957fc6b96898a22b"
+            },
+            "mac-arm64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-insider.192/niksphere-cli-v1.1.0-insider.192-mac-arm64",
+              "size": 25713522,
+              "sha256": "eaaa5059a1660856694dbc7d0830a874767fa97f8b1d795b739384128fac96a0"
+            },
+            "mac-x64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-insider.192/niksphere-cli-v1.1.0-insider.192-mac-x64",
+              "size": 27484864,
+              "sha256": "df38a42eed4084b1020919d3a5a23ec963dbe5347139e57b9c320766ba2698f4"
+            },
+            "win-arm64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-insider.192/niksphere-cli-v1.1.0-insider.192-win-arm64.exe",
+              "size": 25347072,
+              "sha256": "cf40ce06bfc17fa8b911ebd0966106686b9f92a2c1e9c077d4b37efe6aacc23f"
+            },
+            "win-x64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-insider.192/niksphere-cli-v1.1.0-insider.192-win-x64.exe",
+              "size": 27588608,
+              "sha256": "0c95cd8b06f86d4c8dc62693942d78606ef43cd3d12af5407abb5ab6a30f5907"
+            }
+          },
+          "specs": {
+            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-insider.192/niksphere-cli-v1.1.0-insider.192-release-notes.json",
+            "usage": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-insider.192/niksphere-cli-v1.1.0-insider.192-usage.json",
+            "config": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-insider.192/niksphere-cli-v1.1.0-insider.192-config.json",
+            "sbom": {
+              "win-x64": "niksphere-cli-v1.1.0-insider.192-win-x64-sbom.cdx.json",
+              "win-arm64": "niksphere-cli-v1.1.0-insider.192-win-arm64-sbom.cdx.json",
+              "linux-x64": "niksphere-cli-v1.1.0-insider.192-linux-x64-sbom.cdx.json",
+              "linux-arm64": "niksphere-cli-v1.1.0-insider.192-linux-arm64-sbom.cdx.json",
+              "mac-x64": "niksphere-cli-v1.1.0-insider.192-mac-x64-sbom.cdx.json",
+              "mac-arm64": "niksphere-cli-v1.1.0-insider.192-mac-arm64-sbom.cdx.json"
+            }
+          }
+        },
+        {
+          "name": "Niksphere CLI",
+          "version": "v1.1.0-build.117-channel.insider",
+          "published_at": "2026-10-14T14:03:31Z",
+          "downloads": {
+            "linux-arm64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-build.117-channel.insider/niksphere-cli-v1.1.0-build.117-channel.insider-linux-arm64",
+              "size": 23920802
+            },
+            "linux-x64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-build.117-channel.insider/niksphere-cli-v1.1.0-build.117-channel.insider-linux-x64",
+              "size": 25743625
+            },
+            "mac-arm64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-build.117-channel.insider/niksphere-cli-v1.1.0-build.117-channel.insider-mac-arm64",
+              "size": 24241666
+            },
+            "mac-x64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-build.117-channel.insider/niksphere-cli-v1.1.0-build.117-channel.insider-mac-x64",
+              "size": 25872816
+            },
+            "win-arm64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-build.117-channel.insider/niksphere-cli-v1.1.0-build.117-channel.insider-win-arm64.exe",
+              "size": 23935488
+            },
+            "win-x64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-build.117-channel.insider/niksphere-cli-v1.1.0-build.117-channel.insider-win-x64.exe",
+              "size": 26013696
+            }
+          },
+          "specs": {
+            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-build.117-channel.insider/niksphere-cli-v1.1.0-build.117-channel.insider-release-notes.json",
+            "usage": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-build.117-channel.insider/niksphere-cli-v1.1.0-build.117-channel.insider-usage.json",
+            "config": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-build.117-channel.insider/niksphere-cli-v1.1.0-build.117-channel.insider-config.json",
+            "sbom": {
+              "win-x64": "niksphere-cli-v1.1.0-build.117-channel.insider-win-x64-sbom.cdx.json",
+              "win-arm64": "niksphere-cli-v1.1.0-build.117-channel.insider-win-arm64-sbom.cdx.json",
+              "linux-x64": "niksphere-cli-v1.1.0-build.117-channel.insider-linux-x64-sbom.cdx.json",
+              "linux-arm64": "niksphere-cli-v1.1.0-build.117-channel.insider-linux-arm64-sbom.cdx.json",
+              "mac-x64": "niksphere-cli-v1.1.0-build.117-channel.insider-mac-x64-sbom.cdx.json",
+              "mac-arm64": "niksphere-cli-v1.1.0-build.117-channel.insider-mac-arm64-sbom.cdx.json"
+            }
+          }
+        }
+      ],
       "engine": [
         {
           "name": "Niksphere Engine",
@@ -370,52 +466,6 @@
           },
           "sdks": {
             "go": "niksphere-cloud-v1.0.0-build.139-channel.insider-sdk-go.zip"
-          }
-        }
-      ],
-      "cli": [
-        {
-          "name": "Niksphere CLI",
-          "version": "v1.1.0-build.117-channel.insider",
-          "published_at": "2026-10-14T14:03:31Z",
-          "downloads": {
-            "linux-arm64": {
-              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-build.117-channel.insider/niksphere-cli-v1.1.0-build.117-channel.insider-linux-arm64",
-              "size": 23920802
-            },
-            "linux-x64": {
-              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-build.117-channel.insider/niksphere-cli-v1.1.0-build.117-channel.insider-linux-x64",
-              "size": 25743625
-            },
-            "mac-arm64": {
-              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-build.117-channel.insider/niksphere-cli-v1.1.0-build.117-channel.insider-mac-arm64",
-              "size": 24241666
-            },
-            "mac-x64": {
-              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-build.117-channel.insider/niksphere-cli-v1.1.0-build.117-channel.insider-mac-x64",
-              "size": 25872816
-            },
-            "win-arm64": {
-              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-build.117-channel.insider/niksphere-cli-v1.1.0-build.117-channel.insider-win-arm64.exe",
-              "size": 23935488
-            },
-            "win-x64": {
-              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-build.117-channel.insider/niksphere-cli-v1.1.0-build.117-channel.insider-win-x64.exe",
-              "size": 26013696
-            }
-          },
-          "specs": {
-            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-build.117-channel.insider/niksphere-cli-v1.1.0-build.117-channel.insider-release-notes.json",
-            "usage": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-build.117-channel.insider/niksphere-cli-v1.1.0-build.117-channel.insider-usage.json",
-            "config": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-build.117-channel.insider/niksphere-cli-v1.1.0-build.117-channel.insider-config.json",
-            "sbom": {
-              "win-x64": "niksphere-cli-v1.1.0-build.117-channel.insider-win-x64-sbom.cdx.json",
-              "win-arm64": "niksphere-cli-v1.1.0-build.117-channel.insider-win-arm64-sbom.cdx.json",
-              "linux-x64": "niksphere-cli-v1.1.0-build.117-channel.insider-linux-x64-sbom.cdx.json",
-              "linux-arm64": "niksphere-cli-v1.1.0-build.117-channel.insider-linux-arm64-sbom.cdx.json",
-              "mac-x64": "niksphere-cli-v1.1.0-build.117-channel.insider-mac-x64-sbom.cdx.json",
-              "mac-arm64": "niksphere-cli-v1.1.0-build.117-channel.insider-mac-arm64-sbom.cdx.json"
-            }
           }
         }
       ]
