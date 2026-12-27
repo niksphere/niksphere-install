@@ -1,0 +1,6 @@
+linux-arm64 344c4b54d07fd4ab683f3953d9850d5aea9d5a72b1509b8c8cd2920381d9c472 https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0/niksphere-cli-v1.1.0-linux-arm64
+linux-x64 03d4ce14532afd5c3509b747c1ae04e5c30d53b04f0eac762aea7a9b3ae1ecf2 https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0/niksphere-cli-v1.1.0-linux-x64
+mac-arm64 4330bd098a797893e53975135d96f45df338a60f65a9412c879e161dadfa30c6 https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0/niksphere-cli-v1.1.0-mac-arm64
+mac-x64 fcd24890821b0f19c19fcd2f3bc07b42d2c662776f290597c51d23285f8ef7d4 https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0/niksphere-cli-v1.1.0-mac-x64
+win-arm64 3f0ca2ea2c4aaa44e55880e1c11b4aafe422237211b8248a17307540323eca5f https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0/niksphere-cli-v1.1.0-win-arm64.exe
+win-x64 83f48fac7479700ffef87f9ec77b5692d7c36ed8beb105b909b05a88a0d22b3d https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0/niksphere-cli-v1.1.0-win-x64.exe
