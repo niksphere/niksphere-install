@@ -48,10 +48,10 @@ jobs:
             const dryRun = ${{ github.event.inputs.dry_run || 'false' }};
             await script({ github, context, core }, dryRun);
 
-      - name: Trigger Releases Update
+      - name: Start GitHub Pages Deployment
         if: ${{ github.event.inputs.dry_run != 'true' }}
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          echo "Triggering update-releases.yml workflow to sync releases.json..."
-          gh workflow run update-releases.yml --repo "${{ github.repository }}" --ref main || true
+          echo "Starting pages.yml to publish releases.json without the deleted releases..."
+          gh workflow run pages.yml --repo "${{ github.repository }}" --ref main

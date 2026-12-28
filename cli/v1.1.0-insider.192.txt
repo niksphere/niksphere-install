@@ -1,6 +1,0 @@
-linux-arm64 0668484bfbca0205fc94984ccc872fd9e06a27e964f9b4e1045b9ec19307625a https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-insider.192/niksphere-cli-v1.1.0-insider.192-linux-arm64
-linux-x64 fbb96ee75e42bfb39374f3d2c7bb536650703a32276b8ff3957fc6b96898a22b https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-insider.192/niksphere-cli-v1.1.0-insider.192-linux-x64
-mac-arm64 eaaa5059a1660856694dbc7d0830a874767fa97f8b1d795b739384128fac96a0 https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-insider.192/niksphere-cli-v1.1.0-insider.192-mac-arm64
-mac-x64 df38a42eed4084b1020919d3a5a23ec963dbe5347139e57b9c320766ba2698f4 https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-insider.192/niksphere-cli-v1.1.0-insider.192-mac-x64
-win-arm64 cf40ce06bfc17fa8b911ebd0966106686b9f92a2c1e9c077d4b37efe6aacc23f https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-insider.192/niksphere-cli-v1.1.0-insider.192-win-arm64.exe
-win-x64 0c95cd8b06f86d4c8dc62693942d78606ef43cd3d12af5407abb5ab6a30f5907 https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0-insider.192/niksphere-cli-v1.1.0-insider.192-win-x64.exe

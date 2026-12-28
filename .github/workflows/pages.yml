@@ -3,8 +3,6 @@ name: Deploy GitHub Pages
 on:
   push:
     branches: ["main"]
-    paths-ignore:
-      - ".github/**"
   workflow_dispatch:
 
 # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
@@ -29,13 +27,21 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v7
 
+      - name: Generate releases.json
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node .github/scripts/generate-releases.js
+
+      - name: Generate CLI install index
+        run: node .github/scripts/generate-cli-index.js
+
       - name: Setup Pages
         uses: actions/configure-pages@v6
 
       - name: Upload Pages Artifact
         uses: actions/upload-pages-artifact@v5
         with:
-          # Upload entire repository contents (HTML and releases.json)
+          # Upload entire repository contents and the generated files (releases.json and cli/)
           path: '.'
 
       - name: Deploy to GitHub Pages
