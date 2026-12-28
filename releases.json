@@ -177,6 +177,21 @@
       "ide-vscode": [
         {
           "name": "Niksphere VS Code Extension",
+          "version": "v1.0.2-insider.187",
+          "published_at": "2026-12-28T03:18:56Z",
+          "downloads": {
+            "vsix": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-ide-vscode-v1.0.2-insider.187/niksphere-ide-vscode-v1.0.2-insider.187.vsix",
+              "size": 135910
+            }
+          },
+          "specs": {
+            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-ide-vscode-v1.0.2-insider.187/niksphere-ide-vscode-v1.0.2-insider.187-release-notes.json",
+            "sbom": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-ide-vscode-v1.0.2-insider.187/niksphere-ide-vscode-v1.0.2-insider.187-sbom.cdx.json"
+          }
+        },
+        {
+          "name": "Niksphere VS Code Extension",
           "version": "v1.0.0-insider.184",
           "published_at": "2026-12-27T16:52:54Z",
           "downloads": {
