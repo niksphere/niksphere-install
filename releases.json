@@ -1,6 +1,53 @@
 {
   "channels": {
     "stable": {
+      "ide-vscode": [
+        {
+          "name": "Niksphere VS Code Extension",
+          "version": "v1.0.2",
+          "published_at": "2026-12-28T10:05:20Z",
+          "downloads": {
+            "vsix": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-ide-vscode-v1.0.2/niksphere-ide-vscode-v1.0.2.vsix",
+              "size": 135888
+            }
+          },
+          "specs": {
+            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-ide-vscode-v1.0.2/niksphere-ide-vscode-v1.0.2-release-notes.json",
+            "sbom": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-ide-vscode-v1.0.2/niksphere-ide-vscode-v1.0.2-sbom.cdx.json"
+          }
+        },
+        {
+          "name": "Niksphere VS Code Extension",
+          "version": "v1.0.1",
+          "published_at": "2026-12-27T18:45:36Z",
+          "downloads": {
+            "vsix": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-ide-vscode-v1.0.1/niksphere-ide-vscode-v1.0.1.vsix",
+              "size": 136295
+            }
+          },
+          "specs": {
+            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-ide-vscode-v1.0.1/niksphere-ide-vscode-v1.0.1-release-notes.json",
+            "sbom": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-ide-vscode-v1.0.1/niksphere-ide-vscode-v1.0.1-sbom.cdx.json"
+          }
+        },
+        {
+          "name": "Niksphere VS Code Extension",
+          "version": "v1.0.0",
+          "published_at": "2026-12-27T18:25:38Z",
+          "downloads": {
+            "vsix": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-ide-vscode-v1.0.0/niksphere-ide-vscode-v1.0.0.vsix",
+              "size": 178330
+            }
+          },
+          "specs": {
+            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-ide-vscode-v1.0.0/niksphere-ide-vscode-v1.0.0-release-notes.json",
+            "sbom": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-ide-vscode-v1.0.0/niksphere-ide-vscode-v1.0.0-sbom.cdx.json"
+          }
+        }
+      ],
       "cli": [
         {
           "name": "Niksphere CLI",
@@ -111,38 +158,6 @@
           "downloads": {},
           "specs": {
             "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-website-v1.0.0/niksphere-website-v1.0.0-release-notes.json"
-          }
-        }
-      ],
-      "ide-vscode": [
-        {
-          "name": "Niksphere VS Code Extension",
-          "version": "v1.0.1",
-          "published_at": "2026-12-27T18:45:36Z",
-          "downloads": {
-            "vsix": {
-              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-ide-vscode-v1.0.1/niksphere-ide-vscode-v1.0.1.vsix",
-              "size": 136295
-            }
-          },
-          "specs": {
-            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-ide-vscode-v1.0.1/niksphere-ide-vscode-v1.0.1-release-notes.json",
-            "sbom": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-ide-vscode-v1.0.1/niksphere-ide-vscode-v1.0.1-sbom.cdx.json"
-          }
-        },
-        {
-          "name": "Niksphere VS Code Extension",
-          "version": "v1.0.0",
-          "published_at": "2026-12-27T18:25:38Z",
-          "downloads": {
-            "vsix": {
-              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-ide-vscode-v1.0.0/niksphere-ide-vscode-v1.0.0.vsix",
-              "size": 178330
-            }
-          },
-          "specs": {
-            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-ide-vscode-v1.0.0/niksphere-ide-vscode-v1.0.0-release-notes.json",
-            "sbom": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-ide-vscode-v1.0.0/niksphere-ide-vscode-v1.0.0-sbom.cdx.json"
           }
         }
       ],
