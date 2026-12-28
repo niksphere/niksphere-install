@@ -281,6 +281,34 @@
           }
         }
       ],
+      "cloud": [
+        {
+          "name": "Niksphere Cloud",
+          "version": "v1.0.1-insider.182",
+          "published_at": "2026-12-28T03:36:50Z",
+          "downloads": {},
+          "specs": {
+            "openapi": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cloud-v1.0.1-insider.182/niksphere-cloud-v1.0.1-insider.182-openapi.json",
+            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cloud-v1.0.1-insider.182/niksphere-cloud-v1.0.1-insider.182-release-notes.json"
+          },
+          "sdks": {
+            "go": "niksphere-cloud-v1.0.1-insider.182-sdk-go.zip"
+          }
+        },
+        {
+          "name": "Niksphere Cloud",
+          "version": "v1.0.0-insider.180",
+          "published_at": "2026-12-27T17:02:52Z",
+          "downloads": {},
+          "specs": {
+            "openapi": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cloud-v1.0.0-insider.180/niksphere-cloud-v1.0.0-insider.180-openapi.json",
+            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cloud-v1.0.0-insider.180/niksphere-cloud-v1.0.0-insider.180-release-notes.json"
+          },
+          "sdks": {
+            "go": "niksphere-cloud-v1.0.0-insider.180-sdk-go.zip"
+          }
+        }
+      ],
       "cli": [
         {
           "name": "Niksphere CLI",
@@ -412,21 +440,6 @@
           "specs": {
             "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-ide-vscode-v1.0.0-insider.184/niksphere-ide-vscode-v1.0.0-insider.184-release-notes.json",
             "sbom": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-ide-vscode-v1.0.0-insider.184/niksphere-ide-vscode-v1.0.0-insider.184-sbom.cdx.json"
-          }
-        }
-      ],
-      "cloud": [
-        {
-          "name": "Niksphere Cloud",
-          "version": "v1.0.0-insider.180",
-          "published_at": "2026-12-27T17:02:52Z",
-          "downloads": {},
-          "specs": {
-            "openapi": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cloud-v1.0.0-insider.180/niksphere-cloud-v1.0.0-insider.180-openapi.json",
-            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cloud-v1.0.0-insider.180/niksphere-cloud-v1.0.0-insider.180-release-notes.json"
-          },
-          "sdks": {
-            "go": "niksphere-cloud-v1.0.0-insider.180-sdk-go.zip"
           }
         }
       ]
