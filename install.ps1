@@ -13,7 +13,7 @@ $Platform = if ("$env:PROCESSOR_ARCHITEW6432 $env:PROCESSOR_ARCHITECTURE" -match
 try {
     $Index = Invoke-RestMethod -Uri "https://install.niksphere.de/cli/$Release.txt" -UseBasicParsing
 } catch {
-    throw "Niksphere CLI release '$Release' was not found: $_"
+    throw "Niksphere CLI release '$Release' was not found: $($_.Exception.Message)"
 }
 $Entry = $Index -split "\r?\n" | Where-Object { $_ -like "$Platform *" }
 if (-not $Entry) { throw "Niksphere CLI release '$Release' has no download for $Platform." }

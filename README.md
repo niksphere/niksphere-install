@@ -14,4 +14,4 @@ The installation scripts only download and verify the Niksphere CLI and then run
 
 ## Tests
 
-Run the tests with `node --test tests/`.
+Run the tests with `node --test tests/` and `Invoke-Pester tests/`.
