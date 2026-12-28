@@ -1,6 +1,108 @@
 {
   "channels": {
     "stable": {
+      "cli": [
+        {
+          "name": "Niksphere CLI",
+          "version": "v1.1.1",
+          "published_at": "2026-12-28T10:02:53Z",
+          "downloads": {
+            "linux-arm64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.1/niksphere-cli-v1.1.1-linux-arm64",
+              "size": 25428128,
+              "sha256": "9bd5c7a8b1ba1d00502e55b68db76fd314850b6efc12311938c3aa6c7608315f"
+            },
+            "linux-x64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.1/niksphere-cli-v1.1.1-linux-x64",
+              "size": 27324679,
+              "sha256": "bdd2ef3b7baadd845d393f3b4aaae43158a336a1792d531361180d347a6d71a3"
+            },
+            "mac-arm64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.1/niksphere-cli-v1.1.1-mac-arm64",
+              "size": 25729426,
+              "sha256": "478a052ba9a9b9a6f96539898be46766d3f8e12c232c181633f85adc098c4618"
+            },
+            "mac-x64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.1/niksphere-cli-v1.1.1-mac-x64",
+              "size": 27517056,
+              "sha256": "20d3330e5b5bb2187c54f003bc3208921336d2a20a5d136614e27074ae9e2f29"
+            },
+            "win-arm64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.1/niksphere-cli-v1.1.1-win-arm64.exe",
+              "size": 25364480,
+              "sha256": "013470b232ce7854d7e8d06dfe5ab33dea93124f42bf7cfee8d3877f9a51b0c8"
+            },
+            "win-x64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.1/niksphere-cli-v1.1.1-win-x64.exe",
+              "size": 27623424,
+              "sha256": "1556e8b928b318f86a814f1ded7761d6b365c193782a3f51095a1a62510e52b9"
+            }
+          },
+          "specs": {
+            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.1/niksphere-cli-v1.1.1-release-notes.json",
+            "usage": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.1/niksphere-cli-v1.1.1-usage.json",
+            "config": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.1/niksphere-cli-v1.1.1-config.json",
+            "sbom": {
+              "win-x64": "niksphere-cli-v1.1.1-win-x64-sbom.cdx.json",
+              "win-arm64": "niksphere-cli-v1.1.1-win-arm64-sbom.cdx.json",
+              "linux-x64": "niksphere-cli-v1.1.1-linux-x64-sbom.cdx.json",
+              "linux-arm64": "niksphere-cli-v1.1.1-linux-arm64-sbom.cdx.json",
+              "mac-x64": "niksphere-cli-v1.1.1-mac-x64-sbom.cdx.json",
+              "mac-arm64": "niksphere-cli-v1.1.1-mac-arm64-sbom.cdx.json"
+            }
+          }
+        },
+        {
+          "name": "Niksphere CLI",
+          "version": "v1.1.0",
+          "published_at": "2026-12-27T17:36:48Z",
+          "downloads": {
+            "linux-arm64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0/niksphere-cli-v1.1.0-linux-arm64",
+              "size": 25362592,
+              "sha256": "344c4b54d07fd4ab683f3953d9850d5aea9d5a72b1509b8c8cd2920381d9c472"
+            },
+            "linux-x64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0/niksphere-cli-v1.1.0-linux-x64",
+              "size": 27291911,
+              "sha256": "03d4ce14532afd5c3509b747c1ae04e5c30d53b04f0eac762aea7a9b3ae1ecf2"
+            },
+            "mac-arm64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0/niksphere-cli-v1.1.0-mac-arm64",
+              "size": 25713522,
+              "sha256": "4330bd098a797893e53975135d96f45df338a60f65a9412c879e161dadfa30c6"
+            },
+            "mac-x64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0/niksphere-cli-v1.1.0-mac-x64",
+              "size": 27484864,
+              "sha256": "fcd24890821b0f19c19fcd2f3bc07b42d2c662776f290597c51d23285f8ef7d4"
+            },
+            "win-arm64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0/niksphere-cli-v1.1.0-win-arm64.exe",
+              "size": 25347072,
+              "sha256": "3f0ca2ea2c4aaa44e55880e1c11b4aafe422237211b8248a17307540323eca5f"
+            },
+            "win-x64": {
+              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0/niksphere-cli-v1.1.0-win-x64.exe",
+              "size": 27588608,
+              "sha256": "83f48fac7479700ffef87f9ec77b5692d7c36ed8beb105b909b05a88a0d22b3d"
+            }
+          },
+          "specs": {
+            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0/niksphere-cli-v1.1.0-release-notes.json",
+            "usage": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0/niksphere-cli-v1.1.0-usage.json",
+            "config": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0/niksphere-cli-v1.1.0-config.json",
+            "sbom": {
+              "win-x64": "niksphere-cli-v1.1.0-win-x64-sbom.cdx.json",
+              "win-arm64": "niksphere-cli-v1.1.0-win-arm64-sbom.cdx.json",
+              "linux-x64": "niksphere-cli-v1.1.0-linux-x64-sbom.cdx.json",
+              "linux-arm64": "niksphere-cli-v1.1.0-linux-arm64-sbom.cdx.json",
+              "mac-x64": "niksphere-cli-v1.1.0-mac-x64-sbom.cdx.json",
+              "mac-arm64": "niksphere-cli-v1.1.0-mac-arm64-sbom.cdx.json"
+            }
+          }
+        }
+      ],
       "website": [
         {
           "name": "Niksphere Website",
@@ -106,58 +208,6 @@
           },
           "sdks": {
             "go": "niksphere-cloud-v1.0.0-sdk-go.zip"
-          }
-        }
-      ],
-      "cli": [
-        {
-          "name": "Niksphere CLI",
-          "version": "v1.1.0",
-          "published_at": "2026-12-27T17:36:48Z",
-          "downloads": {
-            "linux-arm64": {
-              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0/niksphere-cli-v1.1.0-linux-arm64",
-              "size": 25362592,
-              "sha256": "344c4b54d07fd4ab683f3953d9850d5aea9d5a72b1509b8c8cd2920381d9c472"
-            },
-            "linux-x64": {
-              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0/niksphere-cli-v1.1.0-linux-x64",
-              "size": 27291911,
-              "sha256": "03d4ce14532afd5c3509b747c1ae04e5c30d53b04f0eac762aea7a9b3ae1ecf2"
-            },
-            "mac-arm64": {
-              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0/niksphere-cli-v1.1.0-mac-arm64",
-              "size": 25713522,
-              "sha256": "4330bd098a797893e53975135d96f45df338a60f65a9412c879e161dadfa30c6"
-            },
-            "mac-x64": {
-              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0/niksphere-cli-v1.1.0-mac-x64",
-              "size": 27484864,
-              "sha256": "fcd24890821b0f19c19fcd2f3bc07b42d2c662776f290597c51d23285f8ef7d4"
-            },
-            "win-arm64": {
-              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0/niksphere-cli-v1.1.0-win-arm64.exe",
-              "size": 25347072,
-              "sha256": "3f0ca2ea2c4aaa44e55880e1c11b4aafe422237211b8248a17307540323eca5f"
-            },
-            "win-x64": {
-              "url": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0/niksphere-cli-v1.1.0-win-x64.exe",
-              "size": 27588608,
-              "sha256": "83f48fac7479700ffef87f9ec77b5692d7c36ed8beb105b909b05a88a0d22b3d"
-            }
-          },
-          "specs": {
-            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0/niksphere-cli-v1.1.0-release-notes.json",
-            "usage": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0/niksphere-cli-v1.1.0-usage.json",
-            "config": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-cli-v1.1.0/niksphere-cli-v1.1.0-config.json",
-            "sbom": {
-              "win-x64": "niksphere-cli-v1.1.0-win-x64-sbom.cdx.json",
-              "win-arm64": "niksphere-cli-v1.1.0-win-arm64-sbom.cdx.json",
-              "linux-x64": "niksphere-cli-v1.1.0-linux-x64-sbom.cdx.json",
-              "linux-arm64": "niksphere-cli-v1.1.0-linux-arm64-sbom.cdx.json",
-              "mac-x64": "niksphere-cli-v1.1.0-mac-x64-sbom.cdx.json",
-              "mac-arm64": "niksphere-cli-v1.1.0-mac-arm64-sbom.cdx.json"
-            }
           }
         }
       ]
