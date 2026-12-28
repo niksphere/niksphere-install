@@ -166,6 +166,15 @@
       "website": [
         {
           "name": "Niksphere Website",
+          "version": "v1.0.1-insider.136",
+          "published_at": "2026-12-28T03:23:59Z",
+          "downloads": {},
+          "specs": {
+            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-website-v1.0.1-insider.136/niksphere-website-v1.0.1-insider.136-release-notes.json"
+          }
+        },
+        {
+          "name": "Niksphere Website",
           "version": "v1.0.0-insider.134",
           "published_at": "2026-12-27T16:53:02Z",
           "downloads": {},
