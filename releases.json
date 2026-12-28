@@ -1,6 +1,26 @@
 {
   "channels": {
     "stable": {
+      "website": [
+        {
+          "name": "Niksphere Website",
+          "version": "v1.0.1",
+          "published_at": "2026-12-28T10:39:17Z",
+          "downloads": {},
+          "specs": {
+            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-website-v1.0.1/niksphere-website-v1.0.1-release-notes.json"
+          }
+        },
+        {
+          "name": "Niksphere Website",
+          "version": "v1.0.0",
+          "published_at": "2026-12-27T18:21:28Z",
+          "downloads": {},
+          "specs": {
+            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-website-v1.0.0/niksphere-website-v1.0.0-release-notes.json"
+          }
+        }
+      ],
       "ide-vscode": [
         {
           "name": "Niksphere VS Code Extension",
@@ -147,17 +167,6 @@
               "mac-x64": "niksphere-cli-v1.1.0-mac-x64-sbom.cdx.json",
               "mac-arm64": "niksphere-cli-v1.1.0-mac-arm64-sbom.cdx.json"
             }
-          }
-        }
-      ],
-      "website": [
-        {
-          "name": "Niksphere Website",
-          "version": "v1.0.0",
-          "published_at": "2026-12-27T18:21:28Z",
-          "downloads": {},
-          "specs": {
-            "release-notes": "https://github.com/niksphere/niksphere-install/releases/download/niksphere-website-v1.0.0/niksphere-website-v1.0.0-release-notes.json"
           }
         }
       ],
